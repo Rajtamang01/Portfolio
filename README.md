@@ -1,6 +1,8 @@
-# portfolio
+# Portfolio
 
-I ma tryns make my own portfolio where i will put my projects and my interest and contact section. I am using html css and js for this and is not compeletely made.
-live at:
+I’m currently building my personal portfolio where I’ll be showcasing my projects, sharing my interests, and adding a contact section.
+It’s made with HTML, CSS, and JavaScript (still a work in progress).
 
-Don't forget to message me and suggest me 😉😉😉
+🔗 Live at: https://rajtamang01.github.io/Portfolio/
+
+Don’t forget to drop me a message and share your suggestions 😉
